@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>2D Sandbox</title>
+    <style>
+        body { margin: 0; overflow: hidden; font-family: 'Courier New', monospace; background: #fff; }
+        canvas { display: block; }
+        #ui { position: absolute; top: 10px; left: 10px; width: 300px; pointer-events: none; }
+        #chatBox { 
+            height: 150px; overflow-y: auto; background: rgba(255,255,255,0.9);
+            border: 2px solid #000; padding: 10px; margin-bottom: 2px; pointer-events: auto;
+        }
+        #chatInput { 
+            width: 100%; padding: 10px; border: 2px solid #000; 
+            pointer-events: auto; outline: none; box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+    <div id="ui">
+        <div id="chatBox"><b>chat</b><br></div>
+        <input type="text" id="chatInput" placeholder="Press Enter to talk...">
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
